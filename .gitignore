@@ -1,0 +1,7 @@
+*.exe
+*.obj
+*.pdb
+*.zip
+/test.xml
+/bin/
+/obj/
